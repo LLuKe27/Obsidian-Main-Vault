@@ -1,0 +1,9 @@
+{
+  "accentColor": "#fafafa",
+  "showRibbon": true,
+  "cssTheme": "Simple",
+  "theme": "obsidian",
+  "baseFontSize": 24,
+  "baseFontSizeAction": true,
+  "nativeMenus": true
+}

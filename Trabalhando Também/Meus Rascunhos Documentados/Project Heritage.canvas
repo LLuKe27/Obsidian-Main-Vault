@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{
+			"id":"e4d640eab16d416f",
+			"type":"text",
+			"text":"PROJECT - heritage VI\n\n\nWays of moneys + VI ways earnings",
+			"styleAttributes":{},
+			"x":-320,
+			"y":-300,
+			"width":480,
+			"height":120
+		}
+	],
+	"edges":[],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
