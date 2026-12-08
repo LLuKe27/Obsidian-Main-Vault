@@ -1,0 +1,270 @@
+{
+	"nodes":[
+		{"id":"8c6d2a50baf2b358","type":"group","x":-1960,"y":-140,"width":840,"height":620,"label":"Grupo sem título"},
+		{"id":"dcaecd202a259afb","type":"group","x":-1000,"y":-140,"width":820,"height":620,"label":"Grupo sem título"},
+		{"id":"946694ffa9555ab1","type":"group","x":300,"y":-140,"width":520,"height":620,"label":"Grupo sem título"},
+		{"id":"93c7a1bad59c3105","type":"group","x":900,"y":-140,"width":520,"height":620,"label":"Grupo sem título"},
+		{
+			"id":"b65c6aab94f7749e",
+			"type":"text",
+			"text":"RESOLVIDOS ",
+			"styleAttributes":{},
+			"x":-1700,
+			"y":-100,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"84f8626041152c30",
+			"type":"text",
+			"text":"TRANSFERENCIA ",
+			"styleAttributes":{},
+			"x":-1900,
+			"y":80,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"2affd0613d67ef9b",
+			"type":"text",
+			"text":"Add na resolução - como diminuir o estresse diario \n\n\n",
+			"styleAttributes":{},
+			"x":380,
+			"y":340,
+			"width":380,
+			"height":80
+		},
+		{
+			"id":"71b568921c7deda5",
+			"type":"text",
+			"text":"CALCULO DE PREDIÇÃO E METRICAS FINANCEIRAS ",
+			"styleAttributes":{},
+			"x":-1900,
+			"y":140,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"d11a7df57d6ea8c5",
+			"type":"text",
+			"text":"ALINHAMENTO DA ROTINA ",
+			"styleAttributes":{},
+			"x":-1900,
+			"y":200,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"49bfe6324e834219",
+			"type":"text",
+			"text":"SAUDE INTESTINAL ",
+			"styleAttributes":{},
+			"x":-1900,
+			"y":260,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"158c2523b8de6df2",
+			"type":"text",
+			"text":"ESTABILIDADE DE SAUDE TESTICULAR ",
+			"styleAttributes":{},
+			"x":-1570,
+			"y":80,
+			"width":330,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"15c3ddbdfc6ea06d",
+			"type":"text",
+			"text":"CONSEGUIR ME ACOSTUMAR COM O ALINHAMENTO DA ROTINA ",
+			"styleAttributes":{},
+			"x":-1570,
+			"y":140,
+			"width":330,
+			"height":90,
+			"color":"4"
+		},
+		{
+			"id":"b08ce883b8f256fd",
+			"type":"text",
+			"text":"RESOLVENDO ",
+			"styleAttributes":{},
+			"x":-740,
+			"y":-100,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f1bee6bc311a271d",
+			"type":"text",
+			"text":"A RESOLVER (PROXIMOS)",
+			"styleAttributes":{},
+			"x":440,
+			"y":-100,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"58ea7efb304592fa",
+			"type":"text",
+			"text":"Teste \n- identificar o que me deixa ansioso \n: PROBLEMAS\n: FALTA DE TEMPO \n: MUITA COISA A SER FEITA \n: AUTOPRESSÃO DA ROTINA \n: FOBIA SOCIAL \n: PENSAR EM SEGUNDO PLANO \n\n- O me causa crises \n: ALTA PRESSÃO DO MOMENTO \n: ESTAGIOS EXTREMOS DE PENSAMENTO \n: CALOR\n: URGENCIAS E EMERGENCIAS FORA DO MEU CONTROLE\n\n\n- O que elevam sintomas\n: NÃO DAR UMA PAUSA \n: NAO DORMIR BEM \n: NÃO ME ALIMENTAR BEM \n: USO NÃO MODERADO DE REDES SOCIAIS \n: CARGAS ESSECIVAS DE TRABALHO E DEMANDA NO DIA (COM MOTIVO E SEM MOTIVO)\n: USO NÃO MODERADO DE TELAS NO GERAL\n: MAL GERENCIAMENTO E DISTRIBUIÇÃO DE DEMANDAS \n\n- Ferramentas que podem ser um problemas (se mal usadas)\n: (OBSIDIAN) NO QUE DIZ RESPEITO DA ALTA FRAGMENTAÇÃO DE PLANEJAMENTOS E BOARDS\n: (OBSIDIAN) NO QUE DIZ RESPEITO DA AUSENCIA DE CATEGORIZAÇÃO DE DEMANDAS EM [HIGH DEMAND TASKS](HIGH%20DEMAND%20TASKS.canvas)\n: (NOTION) NO CRONOGRAMA COMO UM TODO\n- Teste: Adicionar limite de uso de ferramentas no dia",
+			"styleAttributes":{},
+			"x":630,
+			"y":590,
+			"width":860,
+			"height":700
+		},
+		{
+			"id":"7547c15cae923fa9",
+			"type":"text",
+			"text":"NA FILA ",
+			"styleAttributes":{},
+			"x":980,
+			"y":-100,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"8e172ce23ddb6d0f",
+			"type":"text",
+			"text":"Resolução de problemas de transtornos mentais",
+			"styleAttributes":{},
+			"x":980,
+			"y":100,
+			"width":420,
+			"height":80
+		},
+		{
+			"id":"c5bd02dd54cf65a5",
+			"type":"text",
+			"text":"PEDENCIAS DE EXAMES E RELACIONADOS ",
+			"styleAttributes":{},
+			"x":980,
+			"y":260,
+			"width":420,
+			"height":80
+		},
+		{
+			"id":"292f4e63ad383a82",
+			"type":"text",
+			"text":"MEIO CARDIACO\n\n- Bateria de exames cardiovasculares e tudo relacionado a arterias",
+			"styleAttributes":{},
+			"x":380,
+			"y":100,
+			"width":400,
+			"height":220
+		},
+		{
+			"id":"a43518b1f29b9268",
+			"type":"text",
+			"text":"PROBLEMAS QUE ESTÃO MARTELANDO A MENTE ",
+			"styleAttributes":{},
+			"x":-240,
+			"y":-280,
+			"width":420,
+			"height":60
+		},
+		{
+			"id":"3848cb1bf468d5c5",
+			"type":"text",
+			"text":"TER FLUXO DE CAIXA FAVORAVEL À SAIDAS",
+			"styleAttributes":{},
+			"x":-560,
+			"y":310,
+			"width":340,
+			"height":80,
+			"color":"2"
+		},
+		{
+			"id":"d43b8b3e3e3a33af",
+			"type":"text",
+			"text":"GERENCIAMENTO DE CRISE",
+			"styleAttributes":{},
+			"x":-560,
+			"y":210,
+			"width":340,
+			"height":80,
+			"color":"2"
+		},
+		{
+			"id":"fbabc811f8ca8e17",
+			"type":"text",
+			"text":"MUDANÇA ",
+			"styleAttributes":{},
+			"x":-920,
+			"y":210,
+			"width":260,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"7cf73b0b858c51b5",
+			"type":"text",
+			"text":"EMPREGO ",
+			"styleAttributes":{},
+			"x":-920,
+			"y":330,
+			"width":260,
+			"height":60,
+			"color":"1"
+		}
+	],
+	"edges":[
+		{
+			"id":"f6be78577bebfafb",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"a43518b1f29b9268",
+			"fromSide":"bottom",
+			"toNode":"b08ce883b8f256fd",
+			"toSide":"right"
+		},
+		{
+			"id":"dc44e4fbdb9e0f44",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"a43518b1f29b9268",
+			"fromSide":"bottom",
+			"toNode":"f1bee6bc311a271d",
+			"toSide":"left"
+		},
+		{
+			"id":"d5da6804d5b74718",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1bee6bc311a271d",
+			"fromSide":"right",
+			"toNode":"7547c15cae923fa9",
+			"toSide":"left"
+		},
+		{
+			"id":"b4ca01dee8b7980d",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b08ce883b8f256fd",
+			"fromSide":"left",
+			"toNode":"b65c6aab94f7749e",
+			"toSide":"right"
+		},
+		{
+			"id":"3d7b2599e839f9e2",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"2affd0613d67ef9b",
+			"fromSide":"bottom",
+			"toNode":"58ea7efb304592fa",
+			"toSide":"left"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
