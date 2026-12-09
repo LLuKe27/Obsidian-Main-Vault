@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"4cd21e6030c72ea8","type":"group","x":-4313,"y":21920,"width":2713,"height":2240,"label":"FIXOS MENSAIS ASSOCIADOS "},
 		{"id":"4f4653b430f07a6d","type":"group","x":-6240,"y":20640,"width":4640,"height":1160,"label":"DIVIDAS ATIVAS "},
-		{"id":"4b453a88f9f307bf","type":"group","x":-4313,"y":24240,"width":2713,"height":1000,"color":"#292929","label":"Grupo sem título"},
+		{"id":"4b453a88f9f307bf","type":"group","x":-4313,"y":24240,"width":2713,"height":880,"color":"#292929","label":"Grupo sem título"},
 		{"id":"077278645c1cd1d9","type":"group","collapsed":true,"x":-6240,"y":21920,"width":1779,"height":800,"color":"1","label":"DIVIDAS ATRASADAS "},
 		{"id":"480aea0bbe967e49","type":"group","x":-6182,"y":22210,"width":862,"height":390,"color":"#ffffff","label":"ZE FELIX"},
 		{"id":"82fdb4799aa13323","type":"group","x":-5280,"y":22210,"width":735,"height":390,"color":"#ff85b6","label":"SAMANTA "},
@@ -670,7 +670,8 @@
 			"x":-2405,
 			"y":23660,
 			"width":260,
-			"height":60
+			"height":60,
+			"color":"4"
 		},
 		{
 			"id":"312f29014f44670a",
@@ -681,6 +682,28 @@
 			"y":24410,
 			"width":420,
 			"height":60
+		},
+		{
+			"id":"bba8ac6dab9ceaeb",
+			"type":"text",
+			"text":"ATÉ **DIA 05** -- DE TODO MÊS",
+			"styleAttributes":{},
+			"x":-2650,
+			"y":24820,
+			"width":420,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"211328b0fcf7f399",
+			"type":"text",
+			"text":"ATÉ **DIA 05** -- DE TODO MÊS",
+			"styleAttributes":{},
+			"x":-2650,
+			"y":24920,
+			"width":420,
+			"height":60,
+			"color":"#000000"
 		},
 		{
 			"id":"12072191f33fa688",
@@ -773,6 +796,28 @@
 			"height":60
 		},
 		{
+			"id":"a6150bbc077b344e",
+			"type":"text",
+			"text":"AGOSTO",
+			"styleAttributes":{},
+			"x":-2145,
+			"y":24820,
+			"width":270,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"cc493d5b24245729",
+			"type":"text",
+			"text":"OUTUBRO",
+			"styleAttributes":{},
+			"x":-2145,
+			"y":24920,
+			"width":270,
+			"height":60,
+			"color":"1"
+		},
+		{
 			"id":"ab1132ef77635f65",
 			"type":"text",
 			"text":"- ATIVA / PAGAR ",
@@ -803,7 +848,7 @@
 			"y":24705,
 			"width":220,
 			"height":60,
-			"color":"4"
+			"color":"1"
 		},
 		{
 			"id":"0d1bbdbdef32c173",
@@ -817,6 +862,28 @@
 			"color":"1"
 		},
 		{
+			"id":"f0c0f3fa1fd0244d",
+			"type":"text",
+			"text":"- ATR / NÃO PAGA",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24820,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"5918eaa38507cc25",
+			"type":"text",
+			"text":"- ATR / NÃO PAGA",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24920,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
 			"id":"85f6fb28f105f089",
 			"type":"text",
 			"text":"- ATIVA / PAGAR ",
@@ -825,7 +892,7 @@
 			"y":24705,
 			"width":280,
 			"height":60,
-			"color":"4"
+			"color":"1"
 		},
 		{
 			"id":"23e23fb16cc09610",
@@ -834,6 +901,26 @@
 			"styleAttributes":{},
 			"x":-3300,
 			"y":24310,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"798ab3db8f7d45e1",
+			"type":"text",
+			"text":"142,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24920,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"ea8b02478ebad37e",
+			"type":"text",
+			"text":"120,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24820,
 			"width":220,
 			"height":60
 		},
@@ -942,6 +1029,16 @@
 			"color":"4"
 		},
 		{
+			"id":"826ff3a4ff66f7d8",
+			"type":"text",
+			"text":"ZE FELIX",
+			"styleAttributes":{},
+			"x":-3740,
+			"y":24820,
+			"width":340,
+			"height":60
+		},
+		{
 			"id":"2a3e2c0aefd4fd43",
 			"type":"text",
 			"text":"BEMOL ",
@@ -951,6 +1048,16 @@
 			"width":340,
 			"height":60,
 			"color":"1"
+		},
+		{
+			"id":"85fea47d03cc159c",
+			"type":"text",
+			"text":"SAMANTA",
+			"styleAttributes":{},
+			"x":-3740,
+			"y":24920,
+			"width":340,
+			"height":60
 		},
 		{
 			"id":"fc15253c94b8407e",
@@ -1665,28 +1772,6 @@
 			"y":21190,
 			"width":185,
 			"height":60
-		},
-		{
-			"id":"bbe38522a10ebf2f",
-			"type":"text",
-			"text":"CARTÃO CREDITO (NUBANK)",
-			"styleAttributes":{},
-			"x":-3900,
-			"y":25600,
-			"width":340,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"ca726ad255047ad6",
-			"type":"text",
-			"text":"BEMOL ",
-			"styleAttributes":{},
-			"x":-3900,
-			"y":25480,
-			"width":340,
-			"height":60,
-			"color":"1"
 		}
 	],
 	"edges":[
@@ -2061,6 +2146,24 @@
 			"fromSide":"bottom",
 			"toNode":"60ded6d9fbf7e6c5",
 			"toSide":"top"
+		},
+		{
+			"id":"8985ffc9d83c59d1",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"2f58db623178d6eb",
+			"fromSide":"bottom",
+			"toNode":"826ff3a4ff66f7d8",
+			"toSide":"left"
+		},
+		{
+			"id":"ad74caf24aad9da7",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"2f58db623178d6eb",
+			"fromSide":"bottom",
+			"toNode":"85fea47d03cc159c",
+			"toSide":"left"
 		},
 		{
 			"id":"7962dab50f812395",
