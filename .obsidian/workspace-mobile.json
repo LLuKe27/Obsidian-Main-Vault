@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "2dcaa6d2a212a4d6",
+    "type": "split",
+    "children": [
+      {
+        "id": "8406a9728e6c2bd1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39d1018f6a4b9904",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Home - Daily Data View/FINANCE BOARD MANAGEMENT - 26.canvas",
+                "viewState": {
+                  "x": -3247.4329167283463,
+                  "y": 23157.229840564454,
+                  "zoom": -1.1638960383828594
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "FINANCE BOARD MANAGEMENT - 26"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "89db0e2b3eb0d311",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "4ee6dbe5ed28954c",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Explorador de arquivos"
+        }
+      },
+      {
+        "id": "1e9e148dfd112074",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Procurar"
+        }
+      },
+      {
+        "id": "c77ad548e62d57ae",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Etiquetas"
+        }
+      },
+      {
+        "id": "f4221231d4aaf0df",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Todas as propriedades"
+        }
+      },
+      {
+        "id": "5cae03fc422ff073",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Marcadores"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "e021c92e1dc09389",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "faeaefe107ad556a",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "oioi26.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Links inversos"
+        }
+      },
+      {
+        "id": "3721b100e425f2b0",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Links de saída"
+        }
+      },
+      {
+        "id": "d878ad04b97f19e2",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Sumário"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "manual-github-vault-sync:Manual GitHub Sync: Pull": false,
+      "manual-github-vault-sync:Manual GitHub Sync: Push": false
+    }
+  },
+  "active": "39d1018f6a4b9904",
+  "lastOpenFiles": [
+    "Home - Daily Data View/EMPLOY OPS CONTROLLER.canvas",
+    "Home - Daily Data View/CALENDARIO - FAMETRO.md",
+    "Trabalhando Também/Meus Rascunhos Documentados/Ways Of money.md",
+    "Trabalhando Também/Meus Rascunhos Documentados/Project Heritage.canvas",
+    "Trabalhando Também/Meus Rascunhos Documentados/Na hora de vibecodar, adicionar na camada de contexto.canvas",
+    "Trabalhando Também/Meus Rascunhos Documentados",
+    "Trabalhando Também/Meus Planejamentos Documentados/Planejamento para Estudos/Como Estudar - Provas.canvas",
+    "Trabalhando Também/Meus Planejamentos Documentados/Planejamento para Estudos/Como Estudar - Eng. SW.md",
+    "Trabalhando Também/Meus Planejamentos Documentados/Planejamento para Estudos/Como Estudar - ENEM.md",
+    "Trabalhando Também/Meus Planejamentos Documentados/Planejamento para Estudos",
+    "Trabalhando Também/Meus Planejamentos Documentados",
+    "Trabalhando Também",
+    "Projetos Ativos/Relatorios Commerce/RELATORIOS E PIMs Ecommerce.canvas",
+    "Projetos Ativos/Relatorios Commerce/PIM FORMAT.md",
+    "Projetos Ativos/Relatorios Commerce/DATA/RELATORIO CLIENTES.canvas",
+    "Projetos Ativos/Relatorios Commerce/DATA/PIM CLIENTES.canvas",
+    "Projetos Ativos/Relatorios Commerce/DATA/ALL.canvas",
+    "Projetos Ativos/Relatorios Commerce/DATA",
+    "Projetos Ativos/Relatorios Commerce",
+    "Projetos Ativos/Networking/Overview & Estrategia.md",
+    "Projetos Ativos/Networking/O começo - Cronologia de eventos.md",
+    "Projetos Ativos/Networking",
+    "Projetos Ativos/20'Project/branding e imagem pessoal.canvas",
+    "Projetos Ativos/20'Project/Projeto Base - 20'Project.md",
+    "Projetos Ativos/20'Project/Brito's Independence OPs.canvas",
+    "Projetos Ativos/20'Project",
+    "Projetos Ativos",
+    "Pasted image 20261030170054.png",
+    "Pasted image 20261030165922.png",
+    "Pasted image 20261030165854.png",
+    "Logic of things.canvas",
+    "Home - Daily Data View",
+    "Arquivo de Dados/Pages/Obsidna Pre-Develoment Method.md",
+    "Arquivo de Dados/Image Cache/Pasted image 20261008173318.png",
+    "Arquivo de Dados/Image Cache/Pasted image 20261007105935.png",
+    "Arquivo de Dados/Image Cache/Pasted image 20261007103901.png",
+    "Arquivo de Dados/Image Cache/Pasted image 20261007103856.png",
+    "Arquivo de Dados/Image Cache/Pasted image 20261007103204.png",
+    "Arquivo de Dados/Image Cache/Pasted image 20261006234439.png",
+    "Arquivo de Dados/Image Cache/2.ARQUIVO DE IMAGENS/f4afd73d-a350-4d88-a7cc-d7ddb1145985.jpeg",
+    "oioi26.md"
+  ]
+}

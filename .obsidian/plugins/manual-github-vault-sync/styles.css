@@ -1,0 +1,143 @@
+/* Manual GitHub Vault Sync — plugin styles. */
+
+.manual-github-vault-sync-status {
+  cursor: pointer;
+}
+.manual-github-vault-sync-status.is-error {
+  color: var(--text-error);
+}
+.manual-github-vault-sync-status.is-conflict {
+  color: var(--text-warning);
+}
+
+.manual-github-vault-sync-ribbon.is-syncing svg {
+  animation: manual-github-vault-sync-spin 1s linear infinite;
+}
+.manual-github-vault-sync-ribbon.is-error {
+  color: var(--text-error);
+}
+.manual-github-vault-sync-ribbon.is-conflict {
+  color: var(--text-warning);
+}
+
+@keyframes manual-github-vault-sync-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Conflict modal */
+.manual-github-vault-sync-conflict-path {
+  font-family: var(--font-monospace);
+  font-size: var(--font-smaller);
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.manual-github-vault-sync-diff {
+  margin: 8px 0;
+  padding: 8px;
+  max-height: 30vh;
+  overflow: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background-color: var(--background-secondary);
+  font-family: var(--font-monospace);
+  font-size: var(--font-smaller);
+  white-space: pre-wrap;
+}
+.manual-github-vault-sync-removed {
+  color: var(--text-error);
+}
+.manual-github-vault-sync-added {
+  color: var(--text-success);
+}
+.manual-github-vault-sync-conflict-columns {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0;
+}
+.manual-github-vault-sync-conflict-column {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.manual-github-vault-sync-conflict-column pre {
+  max-height: 40vh;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+.manual-github-vault-sync-conflict-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+@media (max-width: 640px) {
+  .manual-github-vault-sync-conflict-columns {
+    flex-direction: column;
+  }
+  .manual-github-vault-sync-conflict-buttons button {
+    width: 100%;
+  }
+}
+.manual-github-vault-sync-conflict-label {
+  font-weight: var(--font-semibold);
+  margin-bottom: 4px;
+}
+
+/* Status modal */
+.manual-github-vault-sync-status-modal h2 {
+  margin-top: 0;
+}
+.manual-github-vault-sync-status-section {
+  margin: 12px 0;
+}
+.manual-github-vault-sync-status-section h3 {
+  margin-bottom: 6px;
+}
+.manual-github-vault-sync-status-section ul {
+  margin: 4px 0 0;
+  padding-left: 20px;
+  font-family: var(--font-monospace);
+  font-size: var(--font-smaller);
+  max-height: 25vh;
+  overflow: auto;
+}
+.manual-github-vault-sync-status-empty {
+  color: var(--text-success);
+  font-weight: var(--font-medium);
+}
+.manual-github-vault-sync-status-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+.manual-github-vault-sync-blocked-paths {
+  max-height: 30vh;
+  overflow: auto;
+  font-family: var(--font-monospace);
+}
+
+/* Settings connection diagnostic box */
+.manual-github-vault-sync-connection-result {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-secondary);
+  font-size: var(--font-smaller);
+}
+.manual-github-vault-sync-connection-result:empty {
+  display: none;
+}
+.manual-github-vault-sync-connection-result.is-ok {
+  border-color: var(--text-success);
+  color: var(--text-normal);
+}
+.manual-github-vault-sync-connection-result.is-error {
+  border-color: var(--text-error);
+  color: var(--text-error);
+}
+.manual-github-vault-sync-connection-result ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}

@@ -3,16 +3,14 @@
 		{"id":"4cd21e6030c72ea8","type":"group","x":-4313,"y":21920,"width":2713,"height":2240,"label":"FIXOS MENSAIS ASSOCIADOS "},
 		{"id":"4f4653b430f07a6d","type":"group","x":-6240,"y":20640,"width":4640,"height":1160,"label":"DIVIDAS ATIVAS "},
 		{"id":"4b453a88f9f307bf","type":"group","x":-4313,"y":24240,"width":2713,"height":1000,"color":"#292929","label":"Grupo sem título"},
+		{"id":"6088a09720399a74","type":"group","x":-4461,"y":21000,"width":846,"height":695,"color":"3","label":"EMP MERCADO PAGO "},
+		{"id":"20e450ea260bb8ab","type":"group","x":-2925,"y":21000,"width":730,"height":560,"color":"6","label":"EMPRESTIMO NUBANK"},
+		{"id":"70baca61c81b498a","type":"group","x":-3515,"y":21000,"width":590,"height":560,"color":"6","label":"CREDITO"},
+		{"id":"1faa635cbd0557b3","type":"group","x":-3400,"y":22240,"width":280,"height":280,"label":"Grupo sem título"},
 		{
 			"id":"077278645c1cd1d9",
 			"type":"group",
 			"collapsed":true,
-			"x":-6240,
-			"y":21920,
-			"width":1779,
-			"height":800,
-			"color":"1",
-			"label":"DIVIDAS ATRASADAS ",
 			"collapsedData":{
 				"nodes":[
 					{"id":"480aea0bbe967e49","type":"group","x":58,"y":290,"width":862,"height":390,"color":"#ffffff","label":"ZE FELIX"},
@@ -243,15 +241,17 @@
 						"toSide":"left"
 					}
 				]
-			}
+			},
+			"x":-6240,
+			"y":21920,
+			"width":1779,
+			"height":800,
+			"color":"1",
+			"label":"DIVIDAS ATRASADAS "
 		},
-		{"id":"6088a09720399a74","type":"group","x":-4461,"y":21000,"width":846,"height":695,"color":"3","label":"EMP MERCADO PAGO "},
 		{"id":"88ad05e674f5cc0d","type":"group","x":-5380,"y":21000,"width":780,"height":695,"color":"#2f36fe","label":"BEMOL"},
-		{"id":"20e450ea260bb8ab","type":"group","x":-2925,"y":21000,"width":730,"height":560,"color":"6","label":"EMPRESTIMO NUBANK"},
-		{"id":"70baca61c81b498a","type":"group","x":-3515,"y":21000,"width":590,"height":560,"color":"6","label":"CREDITO"},
 		{"id":"23f66db8ca92d812","type":"group","x":-5160,"y":21040,"width":220,"height":520,"color":"1"},
 		{"id":"91be7e0be7be0f2c","type":"group","x":-4280,"y":21040,"width":220,"height":520,"color":"1"},
-		{"id":"1faa635cbd0557b3","type":"group","x":-3400,"y":22240,"width":280,"height":280,"label":"Grupo sem título"},
 		{
 			"id":"754ff34c0b677dc1",
 			"type":"text",
@@ -413,26 +413,6 @@
 			"height":60
 		},
 		{
-			"id":"ed2c9195c4a29991",
-			"type":"text",
-			"text":"4,49",
-			"styleAttributes":{},
-			"x":-4000,
-			"y":21370,
-			"width":185,
-			"height":60
-		},
-		{
-			"id":"b182c432c14c06b2",
-			"type":"text",
-			"text":"5,75",
-			"styleAttributes":{},
-			"x":-4000,
-			"y":21310,
-			"width":185,
-			"height":60
-		},
-		{
 			"id":"843d25173555a57e",
 			"type":"text",
 			"text":"MERCADO PAGO",
@@ -534,26 +514,6 @@
 			"height":60
 		},
 		{
-			"id":"91ca841735b8679e",
-			"type":"text",
-			"text":"645,00",
-			"styleAttributes":{},
-			"x":-2915,
-			"y":21492,
-			"width":160,
-			"height":60
-		},
-		{
-			"id":"6a0372c72617a764",
-			"type":"text",
-			"text":"NUBANK ",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":21492,
-			"width":140,
-			"height":60
-		},
-		{
 			"id":"6dd4e2afb2aff852",
 			"type":"text",
 			"text":"DEZEMBRO ",
@@ -582,60 +542,6 @@
 			"y":21720,
 			"width":480,
 			"height":60
-		},
-		{
-			"id":"61127e60e1e4d7c0",
-			"type":"text",
-			"text":"23,90",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":22260,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"0d6fada224e68499",
-			"type":"text",
-			"text":"PAYWAY",
-			"styleAttributes":{},
-			"x":-2735,
-			"y":22160,
-			"width":340,
-			"height":60
-		},
-		{
-			"id":"2db2e28563f47ff3",
-			"type":"text",
-			"text":"CREDITO (VIA NUBANK)",
-			"styleAttributes":{},
-			"x":-2735,
-			"y":22350,
-			"width":340,
-			"height":60,
-			"color":"6"
-		},
-		{
-			"id":"83b3fbe1cc08f18a",
-			"type":"text",
-			"text":"DEBITO (VIA NUBANK)",
-			"styleAttributes":{},
-			"x":-2735,
-			"y":22450,
-			"width":340,
-			"height":60,
-			"color":"2"
-		},
-		{
-			"id":"c3493c4cb109b8f0",
-			"type":"text",
-			"text":"DEBITO (VIA BOLETO)",
-			"styleAttributes":{},
-			"x":-2735,
-			"y":22560,
-			"width":340,
-			"height":60,
-			"color":"2"
 		},
 		{
 			"id":"0a310e9f961e14d1",
@@ -678,223 +584,6 @@
 			"height":60
 		},
 		{
-			"id":"327a8b1e5e275c1c",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":22350,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"3107fe1d1665690b",
-			"type":"text",
-			"text":"30,00",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":22450,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"ce927d8c4de8e6a6",
-			"type":"text",
-			"text":"12,90",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":22350,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"9c0f71c37f5ca0c5",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":22450,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"60ded6d9fbf7e6c5",
-			"type":"text",
-			"text":"297,00",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":22560,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"ac5e3286052dc0b3",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":22560,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"d02cad87c3f0c19c",
-			"type":"text",
-			"text":"PAGO",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":23035,
-			"width":280,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"418ccf32271c001d",
-			"type":"text",
-			"text":"PAGO",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":23135,
-			"width":280,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"82339a3df8e01ede",
-			"type":"text",
-			"text":"INTERNET ",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":23135,
-			"width":260,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"0c712bd0c1eb8519",
-			"type":"text",
-			"text":"QUINZENA ",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":23035,
-			"width":260,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"0cd54d38f43ac880",
-			"type":"text",
-			"text":"Google AI PRO",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":22260,
-			"width":260,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"43e32b3751a95b45",
-			"type":"text",
-			"text":"Spotify",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":22350,
-			"width":260,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"7933f325f96ed47f",
-			"type":"text",
-			"text":"NULCEL",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":22450,
-			"width":260,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"2757b4960ffac1d0",
-			"type":"text",
-			"text":"FACULDADE",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":22560,
-			"width":260,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"5cb1af25c320af0c",
-			"type":"text",
-			"text":"Mensalidades - Infraestrutura  ",
-			"styleAttributes":{},
-			"x":-3995,
-			"y":22780,
-			"width":400,
-			"height":60
-		},
-		{
-			"id":"64003f3cb4726e8d",
-			"type":"text",
-			"text":"STATUS",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":22840,
-			"width":280,
-			"height":60
-		},
-		{
-			"id":"8a2375192438bbcf",
-			"type":"text",
-			"text":"**R$ 363.80**",
-			"styleAttributes":{},
-			"x":-3230,
-			"y":22720,
-			"width":153,
-			"height":60
-		},
-		{
-			"id":"7aed953f278d1522",
-			"type":"text",
-			"text":"PAGO",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":22945,
-			"width":280,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"dd9ffff5d8214ba0",
-			"type":"text",
-			"text":"83,90",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23135,
-			"width":220,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"6c914cdf16e0af30",
-			"type":"text",
-			"text":"~310,00",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23035,
-			"width":220,
-			"height":60,
-			"color":"#000000"
-		},
-		{
 			"id":"d24ed411ad230257",
 			"type":"text",
 			"text":"BEMOL (NOVEMBRO)",
@@ -903,71 +592,6 @@
 			"y":21620,
 			"width":300,
 			"height":60
-		},
-		{
-			"id":"770887aaaf87a562",
-			"type":"text",
-			"text":"Mensalidades - Lucas ",
-			"styleAttributes":{},
-			"x":-3995,
-			"y":22160,
-			"width":400,
-			"height":60
-		},
-		{
-			"id":"150b04925fc1f320",
-			"type":"text",
-			"text":"IPTU",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":23245,
-			"width":260,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"d52628e884d774ad",
-			"type":"text",
-			"text":"Aluguel Apartamento",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":22945,
-			"width":260,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"e017290f885f2512",
-			"type":"text",
-			"text":"1100,00",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":22945,
-			"width":220,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"7a3be895fc90ccf4",
-			"type":"text",
-			"text":"40,00",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23245,
-			"width":220,
-			"height":60,
-			"color":"#000000"
-		},
-		{
-			"id":"4ceb9bdf78546109",
-			"type":"text",
-			"text":"PAGO",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":23245,
-			"width":280,
-			"height":60,
-			"color":"#000000"
 		},
 		{
 			"id":"82ba8691c5e709d6",
@@ -980,52 +604,12 @@
 			"height":60
 		},
 		{
-			"id":"1a6e696b17498e8e",
-			"type":"text",
-			"text":"170,00",
-			"styleAttributes":{},
-			"x":-3846,
-			"y":21620,
-			"width":185,
-			"height":60
-		},
-		{
-			"id":"503d543804baee91",
-			"type":"text",
-			"text":"M.P  (NOVEMBRO)",
-			"styleAttributes":{},
-			"x":-4086,
-			"y":21620,
-			"width":225,
-			"height":60
-		},
-		{
 			"id":"db674a1c313ff994",
 			"type":"text",
 			"text":"374,00",
 			"styleAttributes":{},
 			"x":-4845,
 			"y":21620,
-			"width":185,
-			"height":60
-		},
-		{
-			"id":"a1ce8d66d5240a1c",
-			"type":"text",
-			"text":"1,59",
-			"styleAttributes":{},
-			"x":-4000,
-			"y":21190,
-			"width":185,
-			"height":60
-		},
-		{
-			"id":"4f70a51c391822f4",
-			"type":"text",
-			"text":"34,91",
-			"styleAttributes":{},
-			"x":-4000,
-			"y":21250,
 			"width":185,
 			"height":60
 		},
@@ -1100,26 +684,6 @@
 			"height":60
 		},
 		{
-			"id":"273307f8fa0039b0",
-			"type":"text",
-			"text":"444,00",
-			"styleAttributes":{},
-			"x":-3420,
-			"y":21220,
-			"width":185,
-			"height":60
-		},
-		{
-			"id":"82c5c5b03815cf4e",
-			"type":"text",
-			"text":"78,00",
-			"styleAttributes":{},
-			"x":-3235,
-			"y":21220,
-			"width":185,
-			"height":60
-		},
-		{
 			"id":"210e5bb58a12b265",
 			"type":"text",
 			"text":"DEZEMBRO ",
@@ -1137,86 +701,6 @@
 			"x":-2804,
 			"y":21140,
 			"width":185,
-			"height":60
-		},
-		{
-			"id":"654047538f227234",
-			"type":"text",
-			"text":"201,00",
-			"styleAttributes":{},
-			"x":-2803,
-			"y":21200,
-			"width":185,
-			"height":60
-		},
-		{
-			"id":"2d132251f3e3bc32",
-			"type":"text",
-			"text":"-  SALDO+ / PAGA ",
-			"styleAttributes":{},
-			"x":-2755,
-			"y":23760,
-			"width":280,
-			"height":60
-		},
-		{
-			"id":"1ddc15547387c715",
-			"type":"text",
-			"text":"-  SALDO+ / PAGA ",
-			"styleAttributes":{},
-			"x":-2755,
-			"y":23860,
-			"width":280,
-			"height":60
-		},
-		{
-			"id":"8de6ab0cf36754f3",
-			"type":"text",
-			"text":"-  SALDO+ / PAGA ",
-			"styleAttributes":{},
-			"x":-2755,
-			"y":23960,
-			"width":280,
-			"height":60
-		},
-		{
-			"id":"0f0e8a301b204cb2",
-			"type":"text",
-			"text":"10,00",
-			"styleAttributes":{},
-			"x":-3055,
-			"y":23660,
-			"width":220,
-			"height":60
-		},
-		{
-			"id":"29c887c9cd4ea93b",
-			"type":"text",
-			"text":"10,00",
-			"styleAttributes":{},
-			"x":-3055,
-			"y":23760,
-			"width":220,
-			"height":60
-		},
-		{
-			"id":"5051b3578952023b",
-			"type":"text",
-			"text":"10,00",
-			"styleAttributes":{},
-			"x":-3055,
-			"y":23860,
-			"width":220,
-			"height":60
-		},
-		{
-			"id":"665affee28555a4d",
-			"type":"text",
-			"text":"10,00",
-			"styleAttributes":{},
-			"x":-3055,
-			"y":23960,
-			"width":220,
 			"height":60
 		},
 		{
@@ -1250,26 +734,6 @@
 			"height":60
 		},
 		{
-			"id":"fc5ad01f2e4b7ef2",
-			"type":"text",
-			"text":"40,00",
-			"styleAttributes":{},
-			"x":-2880,
-			"y":24080,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"378399dc560792ea",
-			"type":"text",
-			"text":"-  SALDO+ / PAGA ",
-			"styleAttributes":{},
-			"x":-2755,
-			"y":23660,
-			"width":280,
-			"height":60
-		},
-		{
 			"id":"c3ef421703c8dd6e",
 			"type":"text",
 			"text":"SEMANA 1",
@@ -1279,142 +743,6 @@
 			"width":260,
 			"height":60,
 			"color":"4"
-		},
-		{
-			"id":"336053c78c678395",
-			"type":"text",
-			"text":"Semanal - Infraestrutura  ",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":23560,
-			"width":320,
-			"height":60
-		},
-		{
-			"id":"ba8006de8f39642c",
-			"type":"text",
-			"text":"ENERGIA ",
-			"styleAttributes":{},
-			"x":-3695,
-			"y":23345,
-			"width":260,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"318c6c6b88898a48",
-			"type":"text",
-			"text":"Carteirinha",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23660,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"018748ba379df904",
-			"type":"text",
-			"text":"500,00",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23345,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"08cb238144dba684",
-			"type":"text",
-			"text":"Carteirinha",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23760,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"844d8c16899cb07d",
-			"type":"text",
-			"text":"Carteirinha",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23860,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"cd95bf897589817a",
-			"type":"text",
-			"text":"Carteirinha",
-			"styleAttributes":{},
-			"x":-3375,
-			"y":23960,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"d58d427613f37616",
-			"type":"text",
-			"text":"PAGAR",
-			"styleAttributes":{},
-			"x":-3075,
-			"y":23345,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"11a7bdd4f08bdc1a",
-			"type":"text",
-			"text":"NOVEMBRO",
-			"styleAttributes":{},
-			"x":-2735,
-			"y":23345,
-			"width":270,
-			"height":60
-		},
-		{
-			"id":"09ae7faf4d88a642",
-			"type":"text",
-			"text":"**R$ 1,533.9,00**",
-			"styleAttributes":{},
-			"x":-3192,
-			"y":23454,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"8e79db4421a1cba5",
-			"type":"text",
-			"text":"**R$1,190**",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":25040,
-			"width":260,
-			"height":60,
-			"color":"4"
-		},
-		{
-			"id":"973ad82320a9cd84",
-			"type":"text",
-			"text":"- ATIVA / PAGA",
-			"styleAttributes":{},
-			"x":-2760,
-			"y":25040,
-			"width":280,
-			"height":60,
-			"color":"4"
-		},
-		{
-			"id":"2edbe4fc361729a6",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24500,
-			"width":280,
-			"height":60,
-			"color":"1"
 		},
 		{
 			"id":"312f29014f44670a",
@@ -1469,17 +797,6 @@
 			"height":60
 		},
 		{
-			"id":"e3ce47b635395e03",
-			"type":"text",
-			"text":"- ATR / NÃO PAGA",
-			"styleAttributes":{},
-			"x":-2760,
-			"y":25120,
-			"width":297,
-			"height":60,
-			"color":"1"
-		},
-		{
 			"id":"c4859b30bd152c87",
 			"type":"text",
 			"text":"- ATIVA / PAGA",
@@ -1489,94 +806,6 @@
 			"width":320,
 			"height":60,
 			"color":"4"
-		},
-		{
-			"id":"fd9f0135362edffc",
-			"type":"text",
-			"text":"**R$1,452,**",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":25120,
-			"width":260,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"ab1132ef77635f65",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24600,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"bca9a7b0c1553d6e",
-			"type":"text",
-			"text":"170,00",
-			"styleAttributes":{},
-			"x":-3300,
-			"y":24500,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"391ad62fb931b398",
-			"type":"text",
-			"text":"375,00",
-			"styleAttributes":{},
-			"x":-3300,
-			"y":24410,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"a7ed601cfd7077b0",
-			"type":"text",
-			"text":"201,00",
-			"styleAttributes":{},
-			"x":-3300,
-			"y":24705,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"0d1bbdbdef32c173",
-			"type":"text",
-			"text":"444,00",
-			"styleAttributes":{},
-			"x":-3300,
-			"y":24600,
-			"width":220,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"f0c0f3fa1fd0244d",
-			"type":"text",
-			"text":"- ATR / NÃO PAGA",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24820,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"5918eaa38507cc25",
-			"type":"text",
-			"text":"- ATR / NÃO PAGA",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24920,
-			"width":280,
-			"height":60,
-			"color":"1"
 		},
 		{
 			"id":"1dfd6bc0678bd862",
@@ -1607,59 +836,6 @@
 			"y":24500,
 			"width":270,
 			"height":60
-		},
-		{
-			"id":"85f6fb28f105f089",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24705,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"f703f53f20214968",
-			"type":"text",
-			"text":"MERCADO PAGO",
-			"styleAttributes":{},
-			"x":-3740,
-			"y":24500,
-			"width":340,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"826ff3a4ff66f7d8",
-			"type":"text",
-			"text":"ZE FELIX",
-			"styleAttributes":{},
-			"x":-3740,
-			"y":24820,
-			"width":340,
-			"height":60
-		},
-		{
-			"id":"7ade0332265a140e",
-			"type":"text",
-			"text":"STATUS",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24310,
-			"width":280,
-			"height":60
-		},
-		{
-			"id":"a0803331c80df663",
-			"type":"text",
-			"text":"- ATIVA / PAGAR ",
-			"styleAttributes":{},
-			"x":-3020,
-			"y":24410,
-			"width":280,
-			"height":60,
-			"color":"1"
 		},
 		{
 			"id":"1a87832b8ffea447",
@@ -1724,6 +900,200 @@
 			"color":"1"
 		},
 		{
+			"id":"ab1132ef77635f65",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24600,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"391ad62fb931b398",
+			"type":"text",
+			"text":"375,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24410,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"a7ed601cfd7077b0",
+			"type":"text",
+			"text":"201,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24705,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"0d1bbdbdef32c173",
+			"type":"text",
+			"text":"444,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24600,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"f0c0f3fa1fd0244d",
+			"type":"text",
+			"text":"- ATR / NÃO PAGA",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24820,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"5918eaa38507cc25",
+			"type":"text",
+			"text":"- ATR / NÃO PAGA",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24920,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"85f6fb28f105f089",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24705,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"23e23fb16cc09610",
+			"type":"text",
+			"text":"TOTAL",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24310,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"798ab3db8f7d45e1",
+			"type":"text",
+			"text":"142,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24920,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"ea8b02478ebad37e",
+			"type":"text",
+			"text":"120,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24820,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"8e79db4421a1cba5",
+			"type":"text",
+			"text":"**R$1,190**",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":25040,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"973ad82320a9cd84",
+			"type":"text",
+			"text":"- ATIVA / PAGA",
+			"styleAttributes":{},
+			"x":-2760,
+			"y":25040,
+			"width":280,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"2edbe4fc361729a6",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24500,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"e3ce47b635395e03",
+			"type":"text",
+			"text":"- ATR / NÃO PAGA",
+			"styleAttributes":{},
+			"x":-2760,
+			"y":25120,
+			"width":297,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"fd9f0135362edffc",
+			"type":"text",
+			"text":"**R$1,452,**",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":25120,
+			"width":260,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"bca9a7b0c1553d6e",
+			"type":"text",
+			"text":"170,00",
+			"styleAttributes":{},
+			"x":-3300,
+			"y":24500,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"7ade0332265a140e",
+			"type":"text",
+			"text":"STATUS",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24310,
+			"width":280,
+			"height":60
+		},
+		{
+			"id":"a0803331c80df663",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3020,
+			"y":24410,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
 			"id":"2f58db623178d6eb",
 			"type":"text",
 			"text":"Mensalidades - Dividas Ativas e Atrasadas  ",
@@ -1734,13 +1104,64 @@
 			"height":60
 		},
 		{
-			"id":"23e23fb16cc09610",
+			"id":"0f0e8a301b204cb2",
 			"type":"text",
-			"text":"TOTAL",
+			"text":"10,00",
 			"styleAttributes":{},
-			"x":-3300,
-			"y":24310,
+			"x":-3055,
+			"y":23660,
 			"width":220,
+			"height":60
+		},
+		{
+			"id":"29c887c9cd4ea93b",
+			"type":"text",
+			"text":"10,00",
+			"styleAttributes":{},
+			"x":-3055,
+			"y":23760,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"08cb238144dba684",
+			"type":"text",
+			"text":"Carteirinha",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23760,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"844d8c16899cb07d",
+			"type":"text",
+			"text":"Carteirinha",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23860,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f703f53f20214968",
+			"type":"text",
+			"text":"MERCADO PAGO",
+			"styleAttributes":{},
+			"x":-3740,
+			"y":24500,
+			"width":340,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"826ff3a4ff66f7d8",
+			"type":"text",
+			"text":"ZE FELIX",
+			"styleAttributes":{},
+			"x":-3740,
+			"y":24820,
+			"width":340,
 			"height":60
 		},
 		{
@@ -1765,26 +1186,6 @@
 			"height":60
 		},
 		{
-			"id":"798ab3db8f7d45e1",
-			"type":"text",
-			"text":"142,00",
-			"styleAttributes":{},
-			"x":-3300,
-			"y":24920,
-			"width":220,
-			"height":60
-		},
-		{
-			"id":"ea8b02478ebad37e",
-			"type":"text",
-			"text":"120,00",
-			"styleAttributes":{},
-			"x":-3300,
-			"y":24820,
-			"width":220,
-			"height":60
-		},
-		{
 			"id":"fc15253c94b8407e",
 			"type":"text",
 			"text":"EMPRESTIMO (NUBANK)",
@@ -1793,7 +1194,7 @@
 			"y":24705,
 			"width":340,
 			"height":60,
-			"color":"1"
+			"color":"4"
 		},
 		{
 			"id":"2f57b6a54b2cfd57",
@@ -1807,15 +1208,190 @@
 			"color":"1"
 		},
 		{
-			"id":"07cf5db3677fff90",
+			"id":"2d132251f3e3bc32",
 			"type":"text",
-			"text":"DEBITO (VIA GOOGLE PAY)",
+			"text":"-  SALDO+ / PAGA ",
+			"styleAttributes":{},
+			"x":-2755,
+			"y":23760,
+			"width":280,
+			"height":60
+		},
+		{
+			"id":"1ddc15547387c715",
+			"type":"text",
+			"text":"-  SALDO+ / PAGA ",
+			"styleAttributes":{},
+			"x":-2755,
+			"y":23860,
+			"width":280,
+			"height":60
+		},
+		{
+			"id":"8de6ab0cf36754f3",
+			"type":"text",
+			"text":"-  SALDO+ / PAGA ",
+			"styleAttributes":{},
+			"x":-2755,
+			"y":23960,
+			"width":280,
+			"height":60
+		},
+		{
+			"id":"5051b3578952023b",
+			"type":"text",
+			"text":"10,00",
+			"styleAttributes":{},
+			"x":-3055,
+			"y":23860,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"665affee28555a4d",
+			"type":"text",
+			"text":"10,00",
+			"styleAttributes":{},
+			"x":-3055,
+			"y":23960,
+			"width":220,
+			"height":60
+		},
+		{
+			"id":"fc5ad01f2e4b7ef2",
+			"type":"text",
+			"text":"40,00",
+			"styleAttributes":{},
+			"x":-2880,
+			"y":24080,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"378399dc560792ea",
+			"type":"text",
+			"text":"-  SALDO+ / PAGA ",
+			"styleAttributes":{},
+			"x":-2755,
+			"y":23660,
+			"width":280,
+			"height":60
+		},
+		{
+			"id":"336053c78c678395",
+			"type":"text",
+			"text":"Semanal - Infraestrutura  ",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":23560,
+			"width":320,
+			"height":60
+		},
+		{
+			"id":"ba8006de8f39642c",
+			"type":"text",
+			"text":"ENERGIA ",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":23345,
+			"width":260,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"cd95bf897589817a",
+			"type":"text",
+			"text":"Carteirinha",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23960,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"150b04925fc1f320",
+			"type":"text",
+			"text":"IPTU",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":23245,
+			"width":260,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"7a3be895fc90ccf4",
+			"type":"text",
+			"text":"40,00",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23245,
+			"width":220,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"4ceb9bdf78546109",
+			"type":"text",
+			"text":"PAGO",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":23245,
+			"width":280,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"318c6c6b88898a48",
+			"type":"text",
+			"text":"Carteirinha",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23660,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"018748ba379df904",
+			"type":"text",
+			"text":"500,00",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23345,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"d58d427613f37616",
+			"type":"text",
+			"text":"PAGAR",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":23345,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"11a7bdd4f08bdc1a",
+			"type":"text",
+			"text":"NOVEMBRO",
 			"styleAttributes":{},
 			"x":-2735,
-			"y":22260,
-			"width":340,
-			"height":60,
-			"color":"2"
+			"y":23345,
+			"width":270,
+			"height":60
+		},
+		{
+			"id":"09ae7faf4d88a642",
+			"type":"text",
+			"text":"**R$ 1,533.9,00**",
+			"styleAttributes":{},
+			"x":-3192,
+			"y":23454,
+			"width":260,
+			"height":60
 		},
 		{
 			"id":"35fc05ee8e8b8e0e",
@@ -1828,6 +1404,231 @@
 			"height":60
 		},
 		{
+			"id":"d02cad87c3f0c19c",
+			"type":"text",
+			"text":"PAGO",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":23035,
+			"width":280,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"418ccf32271c001d",
+			"type":"text",
+			"text":"PAGO",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":23135,
+			"width":280,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"82339a3df8e01ede",
+			"type":"text",
+			"text":"INTERNET ",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":23135,
+			"width":260,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"0c712bd0c1eb8519",
+			"type":"text",
+			"text":"QUINZENA ",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":23035,
+			"width":260,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"dd9ffff5d8214ba0",
+			"type":"text",
+			"text":"83,90",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23135,
+			"width":220,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"6c914cdf16e0af30",
+			"type":"text",
+			"text":"~310,00",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":23035,
+			"width":220,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"d38127a791d2c69f",
+			"type":"text",
+			"text":"NOVEMBRO",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":23035,
+			"width":270,
+			"height":60
+		},
+		{
+			"id":"5d40af6f56afa5b7",
+			"type":"text",
+			"text":"NOVEMBRO",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":23135,
+			"width":270,
+			"height":60
+		},
+		{
+			"id":"7aed953f278d1522",
+			"type":"text",
+			"text":"PAGO",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":22945,
+			"width":280,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"d52628e884d774ad",
+			"type":"text",
+			"text":"Aluguel Apartamento",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":22945,
+			"width":260,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"e017290f885f2512",
+			"type":"text",
+			"text":"1100,00",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":22945,
+			"width":220,
+			"height":60,
+			"color":"#000000"
+		},
+		{
+			"id":"62bc534fd6a121a4",
+			"type":"text",
+			"text":"NOVEMBRO",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":22945,
+			"width":270,
+			"height":60
+		},
+		{
+			"id":"5cb1af25c320af0c",
+			"type":"text",
+			"text":"Mensalidades - Infraestrutura  ",
+			"styleAttributes":{},
+			"x":-3995,
+			"y":22780,
+			"width":400,
+			"height":60
+		},
+		{
+			"id":"64003f3cb4726e8d",
+			"type":"text",
+			"text":"STATUS",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":22840,
+			"width":280,
+			"height":60
+		},
+		{
+			"id":"8a2375192438bbcf",
+			"type":"text",
+			"text":"**R$ 363.80**",
+			"styleAttributes":{},
+			"x":-3230,
+			"y":22720,
+			"width":153,
+			"height":60
+		},
+		{
+			"id":"60ded6d9fbf7e6c5",
+			"type":"text",
+			"text":"297,00",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":22560,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"ac5e3286052dc0b3",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":22560,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"2757b4960ffac1d0",
+			"type":"text",
+			"text":"FACULDADE",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":22560,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"83b3fbe1cc08f18a",
+			"type":"text",
+			"text":"DEBITO (VIA NUBANK)",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":22450,
+			"width":340,
+			"height":60,
+			"color":"2"
+		},
+		{
+			"id":"c3493c4cb109b8f0",
+			"type":"text",
+			"text":"DEBITO (VIA BOLETO)",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":22560,
+			"width":340,
+			"height":60,
+			"color":"2"
+		},
+		{
+			"id":"9c0f71c37f5ca0c5",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":22450,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
 			"id":"1b12e3aeda9828e2",
 			"type":"text",
 			"text":"MÊS REFERENTE",
@@ -1838,13 +1639,133 @@
 			"height":60
 		},
 		{
-			"id":"62bc534fd6a121a4",
+			"id":"2db2e28563f47ff3",
 			"type":"text",
-			"text":"NOVEMBRO",
+			"text":"CREDITO (VIA NUBANK)",
 			"styleAttributes":{},
 			"x":-2735,
-			"y":22945,
-			"width":270,
+			"y":22350,
+			"width":340,
+			"height":60,
+			"color":"6"
+		},
+		{
+			"id":"327a8b1e5e275c1c",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":22350,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"3107fe1d1665690b",
+			"type":"text",
+			"text":"30,00",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":22450,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"ce927d8c4de8e6a6",
+			"type":"text",
+			"text":"12,90",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":22350,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"43e32b3751a95b45",
+			"type":"text",
+			"text":"Spotify",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":22350,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"7933f325f96ed47f",
+			"type":"text",
+			"text":"NULCEL",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":22450,
+			"width":260,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"61127e60e1e4d7c0",
+			"type":"text",
+			"text":"23,90",
+			"styleAttributes":{},
+			"x":-3375,
+			"y":22260,
+			"width":220,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"0cd54d38f43ac880",
+			"type":"text",
+			"text":"Google AI PRO",
+			"styleAttributes":{},
+			"x":-3695,
+			"y":22260,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"07cf5db3677fff90",
+			"type":"text",
+			"text":"DEBITO (VIA GOOGLE PAY)",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":22260,
+			"width":340,
+			"height":60,
+			"color":"2"
+		},
+		{
+			"id":"681d162e587b9e27",
+			"type":"text",
+			"text":"- ATIVA / PAGAR ",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":22260,
+			"width":280,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"0d6fada224e68499",
+			"type":"text",
+			"text":"PAYWAY",
+			"styleAttributes":{},
+			"x":-2735,
+			"y":22160,
+			"width":340,
+			"height":60
+		},
+		{
+			"id":"770887aaaf87a562",
+			"type":"text",
+			"text":"Mensalidades - Lucas ",
+			"styleAttributes":{},
+			"x":-3995,
+			"y":22160,
+			"width":400,
 			"height":60
 		},
 		{
@@ -1869,34 +1790,113 @@
 			"height":60
 		},
 		{
-			"id":"681d162e587b9e27",
+			"id":"1a6e696b17498e8e",
 			"type":"text",
-			"text":"- ATIVA / PAGAR ",
+			"text":"170,00",
 			"styleAttributes":{},
-			"x":-3075,
-			"y":22260,
-			"width":280,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"d38127a791d2c69f",
-			"type":"text",
-			"text":"NOVEMBRO",
-			"styleAttributes":{},
-			"x":-2735,
-			"y":23035,
-			"width":270,
+			"x":-3846,
+			"y":21620,
+			"width":185,
 			"height":60
 		},
 		{
-			"id":"5d40af6f56afa5b7",
+			"id":"503d543804baee91",
 			"type":"text",
-			"text":"NOVEMBRO",
+			"text":"M.P  (NOVEMBRO)",
 			"styleAttributes":{},
-			"x":-2735,
-			"y":23135,
-			"width":270,
+			"x":-4086,
+			"y":21620,
+			"width":225,
+			"height":60
+		},
+		{
+			"id":"91ca841735b8679e",
+			"type":"text",
+			"text":"645,00",
+			"styleAttributes":{},
+			"x":-2915,
+			"y":21492,
+			"width":160,
+			"height":60
+		},
+		{
+			"id":"6a0372c72617a764",
+			"type":"text",
+			"text":"NUBANK ",
+			"styleAttributes":{},
+			"x":-3075,
+			"y":21492,
+			"width":140,
+			"height":60
+		},
+		{
+			"id":"ed2c9195c4a29991",
+			"type":"text",
+			"text":"4,49",
+			"styleAttributes":{},
+			"x":-4000,
+			"y":21370,
+			"width":185,
+			"height":60
+		},
+		{
+			"id":"b182c432c14c06b2",
+			"type":"text",
+			"text":"5,75",
+			"styleAttributes":{},
+			"x":-4000,
+			"y":21310,
+			"width":185,
+			"height":60
+		},
+		{
+			"id":"4f70a51c391822f4",
+			"type":"text",
+			"text":"34,91",
+			"styleAttributes":{},
+			"x":-4000,
+			"y":21250,
+			"width":185,
+			"height":60
+		},
+		{
+			"id":"273307f8fa0039b0",
+			"type":"text",
+			"text":"444,00",
+			"styleAttributes":{},
+			"x":-3420,
+			"y":21220,
+			"width":185,
+			"height":60
+		},
+		{
+			"id":"82c5c5b03815cf4e",
+			"type":"text",
+			"text":"78,00",
+			"styleAttributes":{},
+			"x":-3235,
+			"y":21220,
+			"width":185,
+			"height":60
+		},
+		{
+			"id":"654047538f227234",
+			"type":"text",
+			"text":"201,00",
+			"styleAttributes":{},
+			"x":-2803,
+			"y":21200,
+			"width":185,
+			"height":60
+		},
+		{
+			"id":"a1ce8d66d5240a1c",
+			"type":"text",
+			"text":"1,59",
+			"styleAttributes":{},
+			"x":-4000,
+			"y":21190,
+			"width":185,
 			"height":60
 		}
 	],
